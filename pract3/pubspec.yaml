@@ -1,0 +1,17 @@
+name: pract3
+description: Weather app via API Ninjas
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+  get_it: ^8.0.3
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
